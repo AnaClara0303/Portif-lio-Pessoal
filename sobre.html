@@ -4,14 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
     <title>Potifólio</title>
 </head>
 <header>
-    <menu>
-        <button><a href="index.html"class="menu">Início<a></button>
-        <button><a href="sobre.html" class="menu">Sobre<a></a></button>
-        <button><a href="contato.html" class="menu">Contato<a></a></button>
-        
+    <menu class="menu">
+       <nav>
+        <a href="index.html"class="menu">Início<a>
+        <a href="sobre.html" class="menu">Sobre<a></a>
+       <a href="contato.html" class="menu">Contato<a></a>
+       </nav>
+    </menu>
 </header>
 <body>
     <h1 id="titulo-principal"> Sobre Mim</h1>
@@ -38,4 +41,31 @@
     </text>
 </div>
 </body>
+<footer>
+    <button class="container" id="btnVoltarTopo">Voltar ao Topo</button>
+        <p id="footer">&copy; 2025 Feito pela aluna: Ana Clara</p>
+   
+    <script>
+        // Seleciona o botão
+        const btnVoltarTopo = document.getElementById('btnVoltarTopo');
+   
+        // Mostra o botão quando o usuário rolar para baixo
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) { // Exibe o botão após 300px de rolagem
+                btnVoltarTopo.style.display = 'block';
+            } else {
+                btnVoltarTopo.style.display = 'none';
+            }
+        });
+   
+        // Adiciona o evento de clique ao botão
+        btnVoltarTopo.addEventListener('click', function() {
+            // Rola suavemente para o topo
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth' // Animação suave
+            });
+        });
+    </script>
+   </footer>
 </html>
